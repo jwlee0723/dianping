@@ -1,9 +1,9 @@
 package com.hmdp;
 
-import com.hmdp.entity.Shop;
-import com.hmdp.service.impl.ShopServiceImpl;
-import com.hmdp.utils.CacheClient;
-import com.hmdp.utils.RedisIdWorker;
+import com.lee.entity.Shop;
+import com.lee.service.impl.ShopServiceImpl;
+import com.lee.utils.CacheClient;
+import com.lee.utils.RedisIdWorker;
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.data.geo.Point;
@@ -20,8 +20,8 @@ import java.util.concurrent.Executors;
 import java.util.concurrent.TimeUnit;
 import java.util.stream.Collectors;
 
-import static com.hmdp.utils.RedisConstants.CACHE_SHOP_KEY;
-import static com.hmdp.utils.RedisConstants.SHOP_GEO_KEY;
+import static com.lee.utils.RedisConstants.CACHE_SHOP_KEY;
+import static com.lee.utils.RedisConstants.SHOP_GEO_KEY;
 
 @SpringBootTest
 class HmDianPingApplicationTests {
